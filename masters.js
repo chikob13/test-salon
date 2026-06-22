@@ -33,28 +33,28 @@ const pageCopy = {
 
 const masterData = {
   ru: [
-    { image: 'assets/master-1.jpg', name: 'Динара Абилова', role: 'Косметолог-эстетист', exp: '8 лет', desc: 'Спокойная, аккуратная подача и сильная экспертиза в уходовых протоколах для кожи лица.', tags: ['уход за лицом', 'чистка', 'восстановление кожи'] },
-    { image: 'assets/master-2.jpg', name: 'Айгерим Сарсенова', role: 'Старший косметолог', exp: '10 лет', desc: 'Работает с премиальными уходами, spa-настроением и сервисом, который хочется рекомендовать.', tags: ['spa-уход', 'anti-age', 'сервис'] },
-    { image: 'assets/master-3.jpg', name: 'Малика Нургалиева', role: 'Beauty-консультант', exp: '6 лет', desc: 'Отвечает за комфортный клиентский путь, подбор процедур и общее ощущение дорогого сервиса.', tags: ['консультации', 'подбор ухода', 'сервис'] },
-    { image: 'assets/master-4.jpg', name: 'Алина Ким', role: 'Визажист и nail-мастер', exp: '7 лет', desc: 'Сильна в вечерних образах, съёмочных макияжах и аккуратной nail-подаче премиального уровня.', tags: ['макияж', 'образы', 'маникюр'] },
-    { image: 'assets/master-5.jpg', name: 'Камила Омарова', role: 'Топ-стилист по волосам', exp: '9 лет', desc: 'Работает с формой, цветом и укладкой. Подходит клиентам, которым важен законченный образ.', tags: ['волосы', 'укладки', 'цвет и стиль'] },
-    { image: 'assets/master-6.jpg', name: 'Назерке Тлеубек', role: 'Эстетист и spa-мастер', exp: '5 лет', desc: 'Мягкий сервис, деликатная работа и процедуры, которые создают ощущение заботы и чистоты бренда.', tags: ['spa', 'эстетика', 'уходовые ритуалы'] }
+    { image: 'master-1.jpg', name: 'Динара Абилова', role: 'Косметолог-эстетист', exp: '8 лет', desc: 'Спокойная, аккуратная подача и сильная экспертиза в уходовых протоколах для кожи лица.', tags: ['уход за лицом', 'чистка', 'восстановление кожи'] },
+    { image: 'master-2.jpg', name: 'Айгерим Сарсенова', role: 'Старший косметолог', exp: '10 лет', desc: 'Работает с премиальными уходами, spa-настроением и сервисом, который хочется рекомендовать.', tags: ['spa-уход', 'anti-age', 'сервис'] },
+    { image: 'master-3.jpg', name: 'Малика Нургалиева', role: 'Beauty-консультант', exp: '6 лет', desc: 'Отвечает за комфортный клиентский путь, подбор процедур и общее ощущение дорогого сервиса.', tags: ['консультации', 'подбор ухода', 'сервис'] },
+    { image: 'master-4.jpg', name: 'Алина Ким', role: 'Визажист и nail-мастер', exp: '7 лет', desc: 'Сильна в вечерних образах, съёмочных макияжах и аккуратной nail-подаче премиального уровня.', tags: ['макияж', 'образы', 'маникюр'] },
+    { image: 'master-5.jpg', name: 'Камила Омарова', role: 'Топ-стилист по волосам', exp: '9 лет', desc: 'Работает с формой, цветом и укладкой. Подходит клиентам, которым важен законченный образ.', tags: ['волосы', 'укладки', 'цвет и стиль'] },
+    { image: 'master-6.jpg', name: 'Назерке Тлеубек', role: 'Эстетист и spa-мастер', exp: '5 лет', desc: 'Мягкий сервис, деликатная работа и процедуры, которые создают ощущение заботы и чистоты бренда.', tags: ['spa', 'эстетика', 'уходовые ритуалы'] }
   ],
   kz: [
-    { image: 'assets/master-1.jpg', name: 'Динара Әбілова', role: 'Косметолог-эстетист', exp: '8 жыл', desc: 'Бет терісіне арналған күтім хаттамаларында мықты тәжірибесі бар, сабырлы әрі ұқыпты маман.', tags: ['бет күтімі', 'тазалау', 'қалпына келтіру'] },
-    { image: 'assets/master-2.jpg', name: 'Айгерім Сәрсенова', role: 'Аға косметолог', exp: '10 жыл', desc: 'Премиум күтім, spa-көңіл күйі және ұсынуға тұрарлық сервис қалыптастырады.', tags: ['spa-күтім', 'anti-age', 'сервис'] },
-    { image: 'assets/master-3.jpg', name: 'Малика Нұрғалиева', role: 'Beauty-кеңесші', exp: '6 жыл', desc: 'Клиенттің ыңғайлы жолына, процедураны таңдауға және қымбат сервис сезіміне жауап береді.', tags: ['кеңес', 'күтім таңдау', 'сервис'] },
-    { image: 'assets/master-4.jpg', name: 'Алина Ким', role: 'Визажист және nail-шебер', exp: '7 жыл', desc: 'Кешкі образдар, түсірілімге арналған макияж және премиум деңгейдегі ұқыпты nail-подача.', tags: ['макияж', 'образ', 'маникюр'] },
-    { image: 'assets/master-5.jpg', name: 'Камила Омарова', role: 'Топ шаш стилисті', exp: '9 жыл', desc: 'Пішін, түс және сәндеумен жұмыс істейді. Дайын образ маңызды клиенттерге өте қолайлы.', tags: ['шаш', 'сәндеу', 'түс пен стиль'] },
-    { image: 'assets/master-6.jpg', name: 'Назерке Тілеубек', role: 'Эстетист және spa-шебер', exp: '5 жыл', desc: 'Жұмсақ сервис, ұқыпты жұмыс және брендтің тазалығын сездіретін күтім рәсімдері.', tags: ['spa', 'эстетика', 'күтім'] }
+    { image: 'master-1.jpg', name: 'Динара Әбілова', role: 'Косметолог-эстетист', exp: '8 жыл', desc: 'Бет терісіне арналған күтім хаттамаларында мықты тәжірибесі бар, сабырлы әрі ұқыпты маман.', tags: ['бет күтімі', 'тазалау', 'қалпына келтіру'] },
+    { image: 'master-2.jpg', name: 'Айгерім Сәрсенова', role: 'Аға косметолог', exp: '10 жыл', desc: 'Премиум күтім, spa-көңіл күйі және ұсынуға тұрарлық сервис қалыптастырады.', tags: ['spa-күтім', 'anti-age', 'сервис'] },
+    { image: 'master-3.jpg', name: 'Малика Нұрғалиева', role: 'Beauty-кеңесші', exp: '6 жыл', desc: 'Клиенттің ыңғайлы жолына, процедураны таңдауға және қымбат сервис сезіміне жауап береді.', tags: ['кеңес', 'күтім таңдау', 'сервис'] },
+    { image: 'master-4.jpg', name: 'Алина Ким', role: 'Визажист және nail-шебер', exp: '7 жыл', desc: 'Кешкі образдар, түсірілімге арналған макияж және премиум деңгейдегі ұқыпты nail-подача.', tags: ['макияж', 'образ', 'маникюр'] },
+    { image: 'master-5.jpg', name: 'Камила Омарова', role: 'Топ шаш стилисті', exp: '9 жыл', desc: 'Пішін, түс және сәндеумен жұмыс істейді. Дайын образ маңызды клиенттерге өте қолайлы.', tags: ['шаш', 'сәндеу', 'түс пен стиль'] },
+    { image: 'master-6.jpg', name: 'Назерке Тілеубек', role: 'Эстетист және spa-шебер', exp: '5 жыл', desc: 'Жұмсақ сервис, ұқыпты жұмыс және брендтің тазалығын сездіретін күтім рәсімдері.', tags: ['spa', 'эстетика', 'күтім'] }
   ],
   en: [
-    { image: 'assets/master-1.jpg', name: 'Dinara Abilova', role: 'Cosmetologist & Esthetician', exp: '8 years', desc: 'Calm presentation and strong expertise in facial care protocols and client comfort.', tags: ['facial care', 'cleansing', 'skin recovery'] },
-    { image: 'assets/master-2.jpg', name: 'Aigerim Sarsenova', role: 'Senior Cosmetologist', exp: '10 years', desc: 'Focused on premium skincare, spa-level atmosphere and service clients want to recommend.', tags: ['spa care', 'anti-age', 'service'] },
-    { image: 'assets/master-3.jpg', name: 'Malika Nurgaliyeva', role: 'Beauty Consultant', exp: '6 years', desc: 'Helps build a smooth client journey, procedure selection and a premium service feeling.', tags: ['consulting', 'care selection', 'service'] },
-    { image: 'assets/master-4.jpg', name: 'Alina Kim', role: 'Makeup & Nail Artist', exp: '7 years', desc: 'Strong in evening looks, shoot-ready makeup and premium-level nail presentation.', tags: ['makeup', 'looks', 'manicure'] },
-    { image: 'assets/master-5.jpg', name: 'Kamila Omarova', role: 'Top Hair Stylist', exp: '9 years', desc: 'Works with shape, color and styling for clients who want a fully finished look.', tags: ['hair', 'styling', 'color & style'] },
-    { image: 'assets/master-6.jpg', name: 'Nazerke Tleubek', role: 'Esthetician & Spa Specialist', exp: '5 years', desc: 'Soft service, delicate work and rituals that create a clean premium brand feeling.', tags: ['spa', 'esthetic care', 'rituals'] }
+    { image: 'master-1.jpg', name: 'Dinara Abilova', role: 'Cosmetologist & Esthetician', exp: '8 years', desc: 'Calm presentation and strong expertise in facial care protocols and client comfort.', tags: ['facial care', 'cleansing', 'skin recovery'] },
+    { image: 'master-2.jpg', name: 'Aigerim Sarsenova', role: 'Senior Cosmetologist', exp: '10 years', desc: 'Focused on premium skincare, spa-level atmosphere and service clients want to recommend.', tags: ['spa care', 'anti-age', 'service'] },
+    { image: 'master-3.jpg', name: 'Malika Nurgaliyeva', role: 'Beauty Consultant', exp: '6 years', desc: 'Helps build a smooth client journey, procedure selection and a premium service feeling.', tags: ['consulting', 'care selection', 'service'] },
+    { image: 'master-4.jpg', name: 'Alina Kim', role: 'Makeup & Nail Artist', exp: '7 years', desc: 'Strong in evening looks, shoot-ready makeup and premium-level nail presentation.', tags: ['makeup', 'looks', 'manicure'] },
+    { image: 'master-5.jpg', name: 'Kamila Omarova', role: 'Top Hair Stylist', exp: '9 years', desc: 'Works with shape, color and styling for clients who want a fully finished look.', tags: ['hair', 'styling', 'color & style'] },
+    { image: 'master-6.jpg', name: 'Nazerke Tleubek', role: 'Esthetician & Spa Specialist', exp: '5 years', desc: 'Soft service, delicate work and rituals that create a clean premium brand feeling.', tags: ['spa', 'esthetic care', 'rituals'] }
   ]
 };
 

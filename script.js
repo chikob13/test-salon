@@ -64,7 +64,7 @@ const data = {
   "ru": {
     "services": [
       {
-        "img": "assets/service-skin.jpg",
+        "img": "service-skin.jpg",
         "title": "Уход за лицом",
         "price": "от 18 000 ₸",
         "duration": "75–90 мин",
@@ -76,7 +76,7 @@ const data = {
         ]
       },
       {
-        "img": "assets/service-hair.jpg",
+        "img": "service-hair.jpg",
         "title": "Стрижка и укладка",
         "price": "от 12 000 ₸",
         "duration": "60–120 мин",
@@ -88,7 +88,7 @@ const data = {
         ]
       },
       {
-        "img": "assets/service-nails.jpg",
+        "img": "service-nails.jpg",
         "title": "Маникюр и покрытие",
         "price": "от 11 000 ₸",
         "duration": "90–120 мин",
@@ -100,7 +100,7 @@ const data = {
         ]
       },
       {
-        "img": "assets/service-lash.jpg",
+        "img": "service-lash.jpg",
         "title": "Брови и ресницы",
         "price": "от 7 000 ₸",
         "duration": "40–75 мин",
@@ -114,25 +114,25 @@ const data = {
     ],
     "specialists": [
       {
-        "img": "assets/master-1.jpg",
+        "img": "master-1.jpg",
         "name": "Динара Абилова",
         "role": "Косметолог-эстетист",
         "text": "Уход за лицом, чистка, восстановление кожи."
       },
       {
-        "img": "assets/master-4.jpg",
+        "img": "master-4.jpg",
         "name": "Алина Ким",
         "role": "Визажист и nail-мастер",
         "text": "Образы, макияж, маникюр и съёмочная подача."
       },
       {
-        "img": "assets/master-5.jpg",
+        "img": "master-5.jpg",
         "name": "Камила Омарова",
         "role": "Топ-стилист по волосам",
         "text": "Стрижки, укладки, цвет и уход за длиной."
       },
       {
-        "img": "assets/master-6.jpg",
+        "img": "master-6.jpg",
         "name": "Назерке Тлеубек",
         "role": "Spa-эстетист",
         "text": "Мягкий сервис и уходовые ритуалы."
@@ -209,7 +209,7 @@ const data = {
     "products": [
       {
         "id": "cleanser",
-        "img": "assets/products/cleansing-gel.svg",
+        "img": "cleansing-gel.svg",
         "title": "Aurum Cleansing Gel",
         "price": 7900,
         "tag": "очищение",
@@ -217,7 +217,7 @@ const data = {
       },
       {
         "id": "serum",
-        "img": "assets/products/vitamin-serum.svg",
+        "img": "vitamin-serum.svg",
         "title": "Vitamin C Glow Serum",
         "price": 14500,
         "tag": "сияние",
@@ -225,7 +225,7 @@ const data = {
       },
       {
         "id": "cream",
-        "img": "assets/products/barrier-cream.svg",
+        "img": "barrier-cream.svg",
         "title": "Barrier Repair Cream",
         "price": 12900,
         "tag": "барьер",
@@ -233,7 +233,7 @@ const data = {
       },
       {
         "id": "spf",
-        "img": "assets/products/spf-veil.svg",
+        "img": "spf-veil.svg",
         "title": "SPF 50 Daily Veil",
         "price": 11200,
         "tag": "spf",
@@ -241,7 +241,7 @@ const data = {
       },
       {
         "id": "patches",
-        "img": "assets/products/eye-patches.svg",
+        "img": "eye-patches.svg",
         "title": "Hydrogel Eye Patches",
         "price": 9800,
         "tag": "eyes",
@@ -249,7 +249,7 @@ const data = {
       },
       {
         "id": "hairmask",
-        "img": "assets/products/hair-mask.svg",
+        "img": "hair-mask.svg",
         "title": "Silk Hair Repair Mask",
         "price": 11900,
         "tag": "hair",
@@ -260,7 +260,7 @@ const data = {
   "kz": {
     "services": [
       {
-        "img": "assets/service-skin.jpg",
+        "img": "service-skin.jpg",
         "title": "Бет күтімі",
         "price": "18 000 ₸ бастап",
         "duration": "75–90 мин",
@@ -272,7 +272,7 @@ const data = {
         ]
       },
       {
-        "img": "assets/service-hair.jpg",
+        "img": "service-hair.jpg",
         "title": "Шаш қию және сәндеу",
         "price": "12 000 ₸ бастап",
         "duration": "60–120 мин",
@@ -284,7 +284,7 @@ const data = {
         ]
       },
       {
-        "img": "assets/service-nails.jpg",
+        "img": "service-nails.jpg",
         "title": "Маникюр және жабын",
         "price": "11 000 ₸ бастап",
         "duration": "90–120 мин",
@@ -296,7 +296,7 @@ const data = {
         ]
       },
       {
-        "img": "assets/service-lash.jpg",
+        "img": "service-lash.jpg",
         "title": "Қас және кірпік",
         "price": "7 000 ₸ бастап",
         "duration": "40–75 мин",
@@ -310,25 +310,25 @@ const data = {
     ],
     "specialists": [
       {
-        "img": "assets/master-1.jpg",
+        "img": "master-1.jpg",
         "name": "Динара Әбілова",
         "role": "Косметолог-эстетист",
         "text": "Бет күтімі, тазалау және теріні қалпына келтіру."
       },
       {
-        "img": "assets/master-4.jpg",
+        "img": "master-4.jpg",
         "name": "Алина Ким",
         "role": "Визажист және nail-шебер",
         "text": "Образ, макияж, маникюр және түсірілімге дайын стиль."
       },
       {
-        "img": "assets/master-5.jpg",
+        "img": "master-5.jpg",
         "name": "Камила Омарова",
         "role": "Топ шаш стилисті",
         "text": "Шаш қию, сәндеу, түс және ұзындық күтімі."
       },
       {
-        "img": "assets/master-6.jpg",
+        "img": "master-6.jpg",
         "name": "Назерке Тілеубек",
         "role": "Spa-эстетист",
         "text": "Жұмсақ сервис және күтім ритуалдары."
@@ -405,7 +405,7 @@ const data = {
     "products": [
       {
         "id": "cleanser",
-        "img": "assets/products/cleansing-gel.svg",
+        "img": "cleansing-gel.svg",
         "title": "Aurum Cleansing Gel",
         "price": 7900,
         "tag": "тазалау",
@@ -413,7 +413,7 @@ const data = {
       },
       {
         "id": "serum",
-        "img": "assets/products/vitamin-serum.svg",
+        "img": "vitamin-serum.svg",
         "title": "Vitamin C Glow Serum",
         "price": 14500,
         "tag": "жарқыл",
@@ -421,7 +421,7 @@ const data = {
       },
       {
         "id": "cream",
-        "img": "assets/products/barrier-cream.svg",
+        "img": "barrier-cream.svg",
         "title": "Barrier Repair Cream",
         "price": 12900,
         "tag": "барьер",
@@ -429,7 +429,7 @@ const data = {
       },
       {
         "id": "spf",
-        "img": "assets/products/spf-veil.svg",
+        "img": "spf-veil.svg",
         "title": "SPF 50 Daily Veil",
         "price": 11200,
         "tag": "spf",
@@ -437,7 +437,7 @@ const data = {
       },
       {
         "id": "patches",
-        "img": "assets/products/eye-patches.svg",
+        "img": "eye-patches.svg",
         "title": "Hydrogel Eye Patches",
         "price": 9800,
         "tag": "eyes",
@@ -445,7 +445,7 @@ const data = {
       },
       {
         "id": "hairmask",
-        "img": "assets/products/hair-mask.svg",
+        "img": "hair-mask.svg",
         "title": "Silk Hair Repair Mask",
         "price": 11900,
         "tag": "hair",
@@ -456,7 +456,7 @@ const data = {
   "en": {
     "services": [
       {
-        "img": "assets/service-skin.jpg",
+        "img": "service-skin.jpg",
         "title": "Facial care",
         "price": "from 18,000 ₸",
         "duration": "75–90 min",
@@ -468,7 +468,7 @@ const data = {
         ]
       },
       {
-        "img": "assets/service-hair.jpg",
+        "img": "service-hair.jpg",
         "title": "Haircut and styling",
         "price": "from 12,000 ₸",
         "duration": "60–120 min",
@@ -480,7 +480,7 @@ const data = {
         ]
       },
       {
-        "img": "assets/service-nails.jpg",
+        "img": "service-nails.jpg",
         "title": "Manicure and coating",
         "price": "from 11,000 ₸",
         "duration": "90–120 min",
@@ -492,7 +492,7 @@ const data = {
         ]
       },
       {
-        "img": "assets/service-lash.jpg",
+        "img": "service-lash.jpg",
         "title": "Brows and lashes",
         "price": "from 7,000 ₸",
         "duration": "40–75 min",
@@ -506,25 +506,25 @@ const data = {
     ],
     "specialists": [
       {
-        "img": "assets/master-1.jpg",
+        "img": "master-1.jpg",
         "name": "Dinara Abilova",
         "role": "Cosmetologist & Esthetician",
         "text": "Facial care, cleansing and skin recovery."
       },
       {
-        "img": "assets/master-4.jpg",
+        "img": "master-4.jpg",
         "name": "Alina Kim",
         "role": "Makeup and nail artist",
         "text": "Looks, makeup, manicure and shoot-ready styling."
       },
       {
-        "img": "assets/master-5.jpg",
+        "img": "master-5.jpg",
         "name": "Kamila Omarova",
         "role": "Top hair stylist",
         "text": "Haircuts, styling, color and length care."
       },
       {
-        "img": "assets/master-6.jpg",
+        "img": "master-6.jpg",
         "name": "Nazerke Tleubek",
         "role": "Spa esthetician",
         "text": "Soft service and care rituals."
@@ -601,7 +601,7 @@ const data = {
     "products": [
       {
         "id": "cleanser",
-        "img": "assets/products/cleansing-gel.svg",
+        "img": "cleansing-gel.svg",
         "title": "Aurum Cleansing Gel",
         "price": 7900,
         "tag": "cleanse",
@@ -609,7 +609,7 @@ const data = {
       },
       {
         "id": "serum",
-        "img": "assets/products/vitamin-serum.svg",
+        "img": "vitamin-serum.svg",
         "title": "Vitamin C Glow Serum",
         "price": 14500,
         "tag": "glow",
@@ -617,7 +617,7 @@ const data = {
       },
       {
         "id": "cream",
-        "img": "assets/products/barrier-cream.svg",
+        "img": "barrier-cream.svg",
         "title": "Barrier Repair Cream",
         "price": 12900,
         "tag": "barrier",
@@ -625,7 +625,7 @@ const data = {
       },
       {
         "id": "spf",
-        "img": "assets/products/spf-veil.svg",
+        "img": "spf-veil.svg",
         "title": "SPF 50 Daily Veil",
         "price": 11200,
         "tag": "spf",
@@ -633,7 +633,7 @@ const data = {
       },
       {
         "id": "patches",
-        "img": "assets/products/eye-patches.svg",
+        "img": "eye-patches.svg",
         "title": "Hydrogel Eye Patches",
         "price": 9800,
         "tag": "eyes",
@@ -641,7 +641,7 @@ const data = {
       },
       {
         "id": "hairmask",
-        "img": "assets/products/hair-mask.svg",
+        "img": "hair-mask.svg",
         "title": "Silk Hair Repair Mask",
         "price": 11900,
         "tag": "hair",

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="540" viewBox="0 0 540 340" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="540" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff7ef"/>
+      <stop offset="1" stop-color="#f3e2d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="540" height="340" rx="36" fill="url(#bg)"/>
+  <circle cx="432" cy="64" r="70" fill="#fff" opacity=".45"/>
+  <circle cx="104" cy="276" r="80" fill="#fff" opacity=".3"/>
+  <rect x="28" y="24" width="140" height="36" rx="18" fill="#ffffff" opacity=".85"/>
+  <text x="98" y="47" text-anchor="middle" fill="#8e684c" style="font: 700 16px 'Noto Sans', Arial, sans-serif; letter-spacing: .18em; text-transform: uppercase;">AURUM LOUNGE</text>
+  
+        <ellipse cx="270" cy="200" rx="92" ry="20" fill="#f7efe7"/>
+        <rect x="196" y="124" width="148" height="58" rx="28" fill="#ffffff" stroke="#8e684c" stroke-width="4" transform="rotate(-8 270 153)"/>
+        <circle cx="228" cy="150" r="8" fill="#8e684c" opacity=".25"/>
+        <circle cx="254" cy="140" r="8" fill="#8e684c" opacity=".25"/>
+        <circle cx="282" cy="154" r="8" fill="#8e684c" opacity=".25"/>
+        <circle cx="308" cy="144" r="8" fill="#8e684c" opacity=".25"/>
+        <path d="M210 106c28-18 62-22 94-10" fill="none" stroke="#8e684c" stroke-width="4" stroke-linecap="round" opacity=".6"/>
+        
+  <text x="48" y="266" fill="#2d2520" style="font: 700 32px 'Noto Sans', Arial, sans-serif; letter-spacing: -.02em;">Protein Cookie</text>
+  <text x="48" y="296" fill="#7b6b61" style="font: 500 18px 'Noto Sans', Arial, sans-serif;">salon snack</text>
+</svg>

@@ -34,34 +34,34 @@ const copy = {
 
 const products = {
   ru: [
-    { id: 'cleanser', cat: 'Очищение', img: 'assets/products/cleansing-gel.png', tag: 'daily care', title: 'Aurum Cleansing Gel', desc: 'Мягкий гель для ежедневного очищения без ощущения стянутости.', price: 7900 },
-    { id: 'serum', cat: 'Сыворотки', img: 'assets/products/vitamin-serum.png', tag: 'glow', title: 'Vitamin C Glow Serum', desc: 'Сыворотка для ровного тона и свежего визуального эффекта кожи.', price: 14500 },
-    { id: 'cream', cat: 'Кремы', img: 'assets/products/barrier-cream.png', tag: 'barrier', title: 'Barrier Repair Cream', desc: 'Крем для восстановления защитного барьера и мягкости кожи.', price: 12900 },
-    { id: 'spf', cat: 'SPF', img: 'assets/products/spf-veil.png', tag: 'spf 50', title: 'SPF 50 Daily Veil', desc: 'Лёгкая дневная защита, которая не утяжеляет макияж.', price: 11200 },
-    { id: 'patches', cat: 'Патчи', img: 'assets/products/eye-patches.png', tag: 'eyes', title: 'Hydrogel Eye Patches', desc: 'Патчи для зоны вокруг глаз перед выходом или съёмкой.', price: 9800 },
-    { id: 'hairmask', cat: 'Волосы', img: 'assets/products/hair-mask.png', tag: 'hair repair', title: 'Silk Hair Repair Mask', desc: 'Маска для мягкости, блеска и ухода за длиной после салона.', price: 11900 },
-    { id: 'cuticle', cat: 'Руки', img: 'assets/products/cuticle-oil.png', tag: 'nails', title: 'Cuticle Oil Pen', desc: 'Масло-карандаш для кутикулы и аккуратного вида рук каждый день.', price: 5900 },
-    { id: 'lash', cat: 'Қас / ресницы', img: 'assets/products/lash-serum.png', tag: 'brow & lash', title: 'Brow & Lash Serum', desc: 'Сыворотка для ежедневного ухода за бровями и ресницами.', price: 8700 }
+    { id: 'cleanser', cat: 'Очищение', img: 'cleansing-gel.png', tag: 'daily care', title: 'Aurum Cleansing Gel', desc: 'Мягкий гель для ежедневного очищения без ощущения стянутости.', price: 7900 },
+    { id: 'serum', cat: 'Сыворотки', img: 'vitamin-serum.png', tag: 'glow', title: 'Vitamin C Glow Serum', desc: 'Сыворотка для ровного тона и свежего визуального эффекта кожи.', price: 14500 },
+    { id: 'cream', cat: 'Кремы', img: 'barrier-cream.png', tag: 'barrier', title: 'Barrier Repair Cream', desc: 'Крем для восстановления защитного барьера и мягкости кожи.', price: 12900 },
+    { id: 'spf', cat: 'SPF', img: 'spf-veil.png', tag: 'spf 50', title: 'SPF 50 Daily Veil', desc: 'Лёгкая дневная защита, которая не утяжеляет макияж.', price: 11200 },
+    { id: 'patches', cat: 'Патчи', img: 'eye-patches.png', tag: 'eyes', title: 'Hydrogel Eye Patches', desc: 'Патчи для зоны вокруг глаз перед выходом или съёмкой.', price: 9800 },
+    { id: 'hairmask', cat: 'Волосы', img: 'hair-mask.png', tag: 'hair repair', title: 'Silk Hair Repair Mask', desc: 'Маска для мягкости, блеска и ухода за длиной после салона.', price: 11900 },
+    { id: 'cuticle', cat: 'Руки', img: 'cuticle-oil.png', tag: 'nails', title: 'Cuticle Oil Pen', desc: 'Масло-карандаш для кутикулы и аккуратного вида рук каждый день.', price: 5900 },
+    { id: 'lash', cat: 'Қас / ресницы', img: 'lash-serum.png', tag: 'brow & lash', title: 'Brow & Lash Serum', desc: 'Сыворотка для ежедневного ухода за бровями и ресницами.', price: 8700 }
   ],
   kz: [
-    { id: 'cleanser', cat: 'Тазалау', img: 'assets/products/cleansing-gel.png', tag: 'daily care', title: 'Aurum Cleansing Gel', desc: 'Күнделікті жұмсақ тазалауға арналған, теріні тартпайтын гель.', price: 7900 },
-    { id: 'serum', cat: 'Сарысулар', img: 'assets/products/vitamin-serum.png', tag: 'glow', title: 'Vitamin C Glow Serum', desc: 'Тері реңін біркелкі әрі балғын көрсетуге арналған сарысу.', price: 14500 },
-    { id: 'cream', cat: 'Кремдер', img: 'assets/products/barrier-cream.png', tag: 'barrier', title: 'Barrier Repair Cream', desc: 'Терінің қорғаныс қабатын қалпына келтіріп, жұмсартады.', price: 12900 },
-    { id: 'spf', cat: 'SPF', img: 'assets/products/spf-veil.png', tag: 'spf 50', title: 'SPF 50 Daily Veil', desc: 'Макияжды ауырлатпайтын жеңіл күндізгі қорғаныс.', price: 11200 },
-    { id: 'patches', cat: 'Патчтар', img: 'assets/products/eye-patches.png', tag: 'eyes', title: 'Hydrogel Eye Patches', desc: 'Шығу немесе түсірілім алдында көз айналасына арналған патчтар.', price: 9800 },
-    { id: 'hairmask', cat: 'Шаш', img: 'assets/products/hair-mask.png', tag: 'hair repair', title: 'Silk Hair Repair Mask', desc: 'Салоннан кейін шашқа жұмсақтық пен жылтыр беретін маска.', price: 11900 },
-    { id: 'cuticle', cat: 'Қол күтімі', img: 'assets/products/cuticle-oil.png', tag: 'nails', title: 'Cuticle Oil Pen', desc: 'Кутикулаға және қолдың ұқыпты көрінісіне арналған май-қалам.', price: 5900 },
-    { id: 'lash', cat: 'Қас / кірпік', img: 'assets/products/lash-serum.png', tag: 'brow & lash', title: 'Brow & Lash Serum', desc: 'Қас пен кірпікке күнделікті күтім жасауға арналған сарысу.', price: 8700 }
+    { id: 'cleanser', cat: 'Тазалау', img: 'cleansing-gel.png', tag: 'daily care', title: 'Aurum Cleansing Gel', desc: 'Күнделікті жұмсақ тазалауға арналған, теріні тартпайтын гель.', price: 7900 },
+    { id: 'serum', cat: 'Сарысулар', img: 'vitamin-serum.png', tag: 'glow', title: 'Vitamin C Glow Serum', desc: 'Тері реңін біркелкі әрі балғын көрсетуге арналған сарысу.', price: 14500 },
+    { id: 'cream', cat: 'Кремдер', img: 'barrier-cream.png', tag: 'barrier', title: 'Barrier Repair Cream', desc: 'Терінің қорғаныс қабатын қалпына келтіріп, жұмсартады.', price: 12900 },
+    { id: 'spf', cat: 'SPF', img: 'spf-veil.png', tag: 'spf 50', title: 'SPF 50 Daily Veil', desc: 'Макияжды ауырлатпайтын жеңіл күндізгі қорғаныс.', price: 11200 },
+    { id: 'patches', cat: 'Патчтар', img: 'eye-patches.png', tag: 'eyes', title: 'Hydrogel Eye Patches', desc: 'Шығу немесе түсірілім алдында көз айналасына арналған патчтар.', price: 9800 },
+    { id: 'hairmask', cat: 'Шаш', img: 'hair-mask.png', tag: 'hair repair', title: 'Silk Hair Repair Mask', desc: 'Салоннан кейін шашқа жұмсақтық пен жылтыр беретін маска.', price: 11900 },
+    { id: 'cuticle', cat: 'Қол күтімі', img: 'cuticle-oil.png', tag: 'nails', title: 'Cuticle Oil Pen', desc: 'Кутикулаға және қолдың ұқыпты көрінісіне арналған май-қалам.', price: 5900 },
+    { id: 'lash', cat: 'Қас / кірпік', img: 'lash-serum.png', tag: 'brow & lash', title: 'Brow & Lash Serum', desc: 'Қас пен кірпікке күнделікті күтім жасауға арналған сарысу.', price: 8700 }
   ],
   en: [
-    { id: 'cleanser', cat: 'Cleansing', img: 'assets/products/cleansing-gel.png', tag: 'daily care', title: 'Aurum Cleansing Gel', desc: 'A soft daily cleanser that leaves skin comfortable, not tight.', price: 7900 },
-    { id: 'serum', cat: 'Serums', img: 'assets/products/vitamin-serum.png', tag: 'glow', title: 'Vitamin C Glow Serum', desc: 'A serum for smoother tone and a fresh visual skin effect.', price: 14500 },
-    { id: 'cream', cat: 'Creams', img: 'assets/products/barrier-cream.png', tag: 'barrier', title: 'Barrier Repair Cream', desc: 'Cream for restoring the skin barrier and keeping skin soft.', price: 12900 },
-    { id: 'spf', cat: 'SPF', img: 'assets/products/spf-veil.png', tag: 'spf 50', title: 'SPF 50 Daily Veil', desc: 'Light daily protection that does not weigh down makeup.', price: 11200 },
-    { id: 'patches', cat: 'Eye care', img: 'assets/products/eye-patches.png', tag: 'eyes', title: 'Hydrogel Eye Patches', desc: 'Eye-area patches for a fresh look before going out or shooting.', price: 9800 },
-    { id: 'hairmask', cat: 'Hair', img: 'assets/products/hair-mask.png', tag: 'hair repair', title: 'Silk Hair Repair Mask', desc: 'Mask for softness, shine and length care after the salon.', price: 11900 },
-    { id: 'cuticle', cat: 'Hands', img: 'assets/products/cuticle-oil.png', tag: 'nails', title: 'Cuticle Oil Pen', desc: 'Oil pen for cuticle care and a neat hand look every day.', price: 5900 },
-    { id: 'lash', cat: 'Brows / lashes', img: 'assets/products/lash-serum.png', tag: 'brow & lash', title: 'Brow & Lash Serum', desc: 'Serum for daily brow and lash care.', price: 8700 }
+    { id: 'cleanser', cat: 'Cleansing', img: 'cleansing-gel.png', tag: 'daily care', title: 'Aurum Cleansing Gel', desc: 'A soft daily cleanser that leaves skin comfortable, not tight.', price: 7900 },
+    { id: 'serum', cat: 'Serums', img: 'vitamin-serum.png', tag: 'glow', title: 'Vitamin C Glow Serum', desc: 'A serum for smoother tone and a fresh visual skin effect.', price: 14500 },
+    { id: 'cream', cat: 'Creams', img: 'barrier-cream.png', tag: 'barrier', title: 'Barrier Repair Cream', desc: 'Cream for restoring the skin barrier and keeping skin soft.', price: 12900 },
+    { id: 'spf', cat: 'SPF', img: 'spf-veil.png', tag: 'spf 50', title: 'SPF 50 Daily Veil', desc: 'Light daily protection that does not weigh down makeup.', price: 11200 },
+    { id: 'patches', cat: 'Eye care', img: 'eye-patches.png', tag: 'eyes', title: 'Hydrogel Eye Patches', desc: 'Eye-area patches for a fresh look before going out or shooting.', price: 9800 },
+    { id: 'hairmask', cat: 'Hair', img: 'hair-mask.png', tag: 'hair repair', title: 'Silk Hair Repair Mask', desc: 'Mask for softness, shine and length care after the salon.', price: 11900 },
+    { id: 'cuticle', cat: 'Hands', img: 'cuticle-oil.png', tag: 'nails', title: 'Cuticle Oil Pen', desc: 'Oil pen for cuticle care and a neat hand look every day.', price: 5900 },
+    { id: 'lash', cat: 'Brows / lashes', img: 'lash-serum.png', tag: 'brow & lash', title: 'Brow & Lash Serum', desc: 'Serum for daily brow and lash care.', price: 8700 }
   ]
 };
 
