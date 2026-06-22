@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aurum Beauty Studio — Наши мастера</title>
+  <meta name="description" content="Команда мастеров Aurum Beauty Studio: отдельная страница с фотографиями, направлениями и подачей премиального салона." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800;900&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb--one"></div>
+  <div class="bg-orb bg-orb--two"></div>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Aurum Beauty Studio">
+        <span class="brand__logo">A</span>
+        <span class="brand__copy">
+          <strong>AURUM</strong>
+          <small>BEAUTY STUDIO</small>
+        </span>
+      </a>
+
+      <nav class="nav" data-nav>
+        <a href="index.html#about" data-i18n="nav.about">О салоне</a>
+        <a href="index.html#services" data-i18n="nav.services">Услуги</a>
+        <a href="masters.html" data-i18n="nav.masters">Наши мастера</a>
+        <a href="pricing.html" data-i18n="nav.pricing">Прайс</a>
+        <a href="shop.html" data-i18n="nav.shop">Магазин</a>
+        <a href="menu.html" data-i18n="nav.menu">Меню</a>
+        <a href="account.html" data-i18n="nav.account">Кабинет</a>
+
+        <div class="lang lang--mobile">
+          <button type="button" class="lang__btn" data-lang="ru">РУС</button>
+          <button type="button" class="lang__btn" data-lang="kz">ҚАЗ</button>
+          <button type="button" class="lang__btn" data-lang="en">ENG</button>
+        </div>
+
+        <a class="nav__action" href="index.html" data-i18n="buttons.back">На главную</a>
+        <a class="nav__action nav__action--gold" href="index.html#contact" data-i18n="buttons.book">Записаться</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang lang--desktop">
+          <button type="button" class="lang__btn" data-lang="ru">РУС</button>
+          <button type="button" class="lang__btn" data-lang="kz">ҚАЗ</button>
+          <button type="button" class="lang__btn" data-lang="en">ENG</button>
+        </div>
+        <a class="ghost-btn desktop-only" href="index.html" data-i18n="buttons.back">На главную</a>
+        <a class="gold-btn desktop-only" href="index.html#contact" data-i18n="buttons.book">Записаться</a>
+        <button class="menu-btn" type="button" aria-label="Open menu" data-nav-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="subhero section">
+      <div class="container subhero__grid">
+        <div class="subhero__copy reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">КОМАНДА AURUM</p>
+          <h1 data-i18n-html="hero.title">Наши мастера <span>премиальный сервис начинается с сильной команды</span></h1>
+          <p class="hero__text" data-i18n="hero.text">Отдельная страница мастеров делает сайт сильнее: больше доверия, понятнее специализация и выше конверсия в запись.</p>
+          <div class="hero__cta">
+            <a class="gold-btn" href="index.html#contact" data-i18n="buttons.book">Записаться</a>
+            <a class="ghost-btn" href="index.html" data-i18n="buttons.back">На главную</a>
+          </div>
+          <div class="hero__facts">
+            <div class="fact-card"><strong>6</strong><span data-i18n="hero.fact1">мастеров в команде</span></div>
+            <div class="fact-card"><strong>5+</strong><span data-i18n="hero.fact2">направлений услуг</span></div>
+            <div class="fact-card"><strong>PRO</strong><span data-i18n="hero.fact3">премиальная подача</span></div>
+          </div>
+        </div>
+        <div class="subhero__visual reveal">
+          <div class="subhero__visual-grid">
+            <img src="assets/master-1.jpg" alt="Master portrait" data-i18n-alt="alts.master1">
+            <img src="assets/master-4.jpg" alt="Master portrait" data-i18n-alt="alts.master2">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="masters-page section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="section.eyebrow">НАШИ МАСТЕРА</p>
+          <h2 data-i18n="section.title">Команда, которую хочется показать отдельно</h2>
+          <p data-i18n="section.text">Здесь клиент видит лица, направления, опыт и может быстрее выбрать специалиста под свою задачу.</p>
+        </div>
+        <div class="masters-grid" data-master-grid></div>
+      </div>
+    </section>
+
+    <section class="newsletter section">
+      <div class="container newsletter__grid">
+        <div class="newsletter__copy reveal">
+          <p class="eyebrow" data-i18n="cta.eyebrow">ГОТОВО К ПРОДАЖЕ</p>
+          <h2 data-i18n="cta.title">Отдельная страница мастеров усиливает доверие к бренду</h2>
+          <p data-i18n="cta.text">Такой блок особенно хорошо работает для салонов, клиник, студий массажа и любых beauty-проектов, где важен личный контакт с мастером.</p>
+        </div>
+        <div class="contact-card reveal">
+          <h3 data-i18n="cta.cardTitle">Хотите дальше усиливать сайт?</h3>
+          <ul>
+            <li data-i18n="cta.item1">добавить реальные отзывы</li>
+            <li data-i18n="cta.item2">видео-блок про салон</li>
+            <li data-i18n="cta.item3">онлайн-запись с календарём</li>
+            <li data-i18n="cta.item4">карточки услуг под каждого мастера</li>
+          </ul>
+          <a class="gold-btn" href="index.html#contact" data-i18n="buttons.book">Записаться</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a class="brand brand--footer" href="index.html">
+          <span class="brand__logo">A</span>
+          <span class="brand__copy">
+            <strong>AURUM</strong>
+            <small>BEAUTY STUDIO</small>
+          </span>
+        </a>
+        <p data-i18n="footer.text">Отдельная страница мастеров — часть готовой концепции сайта для beauty-бизнеса.</p>
+      </div>
+      <div class="footer__right">
+        <a class="ghost-btn" href="index.html" data-i18n="buttons.back">На главную</a>
+        <a class="gold-btn" href="index.html#contact" data-i18n="buttons.book">Записаться</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="mobile-cta" type="button" onclick="location.href='index.html#contact'">
+    <span>🗓</span>
+    <span data-i18n="buttons.book">Записаться</span>
+  </button>
+
+  <script src="masters.js"></script>
+</body>
+</html>

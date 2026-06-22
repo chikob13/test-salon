@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aurum — Прайс-лист</title>
+  <meta name="description" content="Красивый прайс-лист салона красоты в формате beauty menu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800;900&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb--one"></div><div class="bg-orb bg-orb--two"></div><div class="bg-noise"></div>
+  <header class="header"><div class="container header__inner"><a class="brand" href="index.html"><span class="brand__logo">A</span><span class="brand__copy"><strong>AURUM</strong><small>BEAUTY MENU</small></span></a><nav class="nav" data-nav><a href="index.html" data-i18n="nav.home">Главная</a><a href="masters.html" data-i18n="nav.masters">Мастера</a><a href="pricing.html" data-i18n="nav.pricing">Прайс</a><a href="shop.html" data-i18n="nav.shop">Магазин</a>
+        <a href="menu.html" data-i18n="nav.menu">Меню</a><a href="account.html" data-i18n="nav.account">Кабинет</a><div class="lang lang--mobile"><button class="lang__btn" data-lang="ru">РУС</button><button class="lang__btn" data-lang="kz">ҚАЗ</button><button class="lang__btn" data-lang="en">ENG</button></div></nav><div class="header__actions"><div class="lang lang--desktop"><button class="lang__btn" data-lang="ru">РУС</button><button class="lang__btn" data-lang="kz">ҚАЗ</button><button class="lang__btn" data-lang="en">ENG</button></div><a class="gold-btn desktop-only" href="index.html#contact" data-i18n="buttons.book">Записаться</a><button class="menu-btn" data-nav-toggle><span></span><span></span></button></div></div></header>
+  <main>
+    <section class="subhero section"><div class="container subhero__grid"><div class="subhero__copy reveal"><p class="eyebrow" data-i18n="hero.eyebrow">BEAUTY MENU</p><h1 data-i18n-html="hero.title">Прайс, который хочется <span>листать как меню премиального салона</span></h1><p class="hero__text" data-i18n="hero.text">Цены разбиты по категориям, карточки аккуратные, текст не перегружен. Девушкам удобно быстро понять услугу, стоимость и записаться.</p><div class="hero__cta"><a class="gold-btn" href="index.html#contact" data-i18n="buttons.book">Записаться</a><a class="ghost-btn" href="shop.html" data-i18n="buttons.shop">Открыть магазин</a></div></div><div class="subhero__visual reveal"><div class="browser-mock price-hero-card"><div class="browser-mock__bar"><span></span><span></span><span></span></div><div class="price-mini"><span>Signature Facial</span><strong>18 000 ₸</strong></div><div class="price-mini"><span>Evening Makeup</span><strong>20 000 ₸</strong></div><div class="price-mini"><span>Gel Manicure</span><strong>11 000 ₸</strong></div></div></div></div></section>
+    <section class="section"><div class="container"><div class="pricing-tabs reveal" data-pricing-tabs></div><div class="beauty-menu beauty-menu--page" data-pricing-grid></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer__inner"><div><a class="brand brand--footer" href="index.html"><span class="brand__logo">A</span><span class="brand__copy"><strong>AURUM</strong><small>BEAUTY STUDIO</small></span></a><p data-i18n="footer.text">Прайс-лист вынесен отдельно, чтобы главная страница была легче и дороже визуально.</p></div><div class="footer__right"><a class="ghost-btn" href="index.html" data-i18n="nav.home">Главная</a><a class="gold-btn" href="index.html#contact" data-i18n="buttons.book">Записаться</a></div></div></footer>
+  <script src="pricing.js"></script>
+</body>
+</html>

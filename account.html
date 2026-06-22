@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aurum — Личный кабинет</title>
+  <meta name="description" content="Профессиональный демо-кабинет клиента салона красоты: регистрация, вход, профиль, скидки, записи и заказы." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800;900&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb--one"></div><div class="bg-orb bg-orb--two"></div><div class="bg-noise"></div>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html"><span class="brand__logo">A</span><span class="brand__copy"><strong>AURUM</strong><small>CLIENT ACCOUNT</small></span></a>
+      <nav class="nav" data-nav>
+        <a href="index.html" data-i18n="nav.home">Главная</a>
+        <a href="masters.html" data-i18n="nav.masters">Мастера</a>
+        <a href="pricing.html" data-i18n="nav.pricing">Прайс</a>
+        <a href="shop.html" data-i18n="nav.shop">Магазин</a>
+        <a href="menu.html" data-i18n="nav.menu">Меню</a>
+        <div class="lang lang--mobile"><button class="lang__btn" data-lang="ru">РУС</button><button class="lang__btn" data-lang="kz">ҚАЗ</button><button class="lang__btn" data-lang="en">ENG</button></div>
+      </nav>
+      <div class="header__actions">
+        <div class="lang lang--desktop"><button class="lang__btn" data-lang="ru">РУС</button><button class="lang__btn" data-lang="kz">ҚАЗ</button><button class="lang__btn" data-lang="en">ENG</button></div>
+        <a class="gold-btn desktop-only" href="index.html#contact" data-i18n="buttons.book">Записаться</a>
+        <button class="menu-btn" type="button" data-nav-toggle><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="account-page">
+    <section class="section">
+      <div class="container account-hero">
+        <div class="account-hero__copy reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">ЛИЧНЫЙ КАБИНЕТ</p>
+          <h1 data-i18n-html="hero.title">Кабинет клиента <span>с регистрацией и паролем</span></h1>
+          <p data-i18n="hero.text">В реальном проекте здесь будет история записей, персональные скидки, избранные услуги, покупки и быстрый повторный заказ.</p>
+        </div>
+        <div class="account-auth-card reveal" data-auth-zone>
+          <div class="auth-tabs"><button class="auth-tab is-active" data-account-tab="register" data-i18n="auth.register">Регистрация</button><button class="auth-tab" data-account-tab="login" data-i18n="auth.login">Вход</button></div>
+          <form class="stack-form account-form is-active" data-account-form="register">
+            <label><span data-i18n="forms.name">Имя</span><input name="name" type="text" placeholder="Алина" required></label>
+            <label><span data-i18n="forms.email">Email</span><input name="email" type="email" placeholder="you@example.com" required></label>
+            <label><span data-i18n="forms.phone">Телефон</span><input name="phone" type="tel" placeholder="+7 700 000 00 00" required></label>
+            <label><span data-i18n="forms.password">Пароль</span><input name="password" type="password" minlength="6" data-i18n-placeholder="forms.passwordHint" placeholder="минимум 6 символов" required></label>
+            <label class="checkbox"><input name="subscribed" type="checkbox" checked><span data-i18n="forms.agree">Получать акции, напоминания и персональные предложения.</span></label>
+            <button class="gold-btn" type="submit" data-i18n="auth.create">Создать кабинет</button>
+          </form>
+          <form class="stack-form account-form" data-account-form="login">
+            <label><span data-i18n="forms.email">Email</span><input name="email" type="email" placeholder="you@example.com" required></label>
+            <label><span data-i18n="forms.password">Пароль</span><input name="password" type="password" data-i18n-placeholder="forms.passwordPlaceholder" placeholder="Ваш пароль" required></label>
+            <button class="dark-btn" type="submit" data-i18n="auth.enter">Войти</button>
+            <small data-i18n="auth.demo">Для теста: aidana@mail.kz / demo123</small>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section account-dashboard-section hidden" data-dashboard>
+      <div class="container account-dashboard">
+        <aside class="profile-card reveal">
+          <p class="eyebrow">AURUM CLIENT</p>
+          <div class="profile-avatar" data-profile-initial>A</div>
+          <h2 data-profile-name>Клиент</h2>
+          <p data-profile-email>email</p>
+          <div class="profile-badge" data-i18n="dashboard.badge">Персональная скидка AURUM15</div>
+          <button class="ghost-btn" type="button" data-logout data-i18n="dashboard.logout">Выйти</button>
+        </aside>
+        <div class="dashboard-main">
+          <div class="dashboard-kpis reveal">
+            <div class="admin-kpi"><span data-i18n="dashboard.requests">Заявки</span><strong data-kpi-bookings>0</strong></div>
+            <div class="admin-kpi"><span data-i18n="dashboard.orders">Заказы</span><strong data-kpi-orders>0</strong></div>
+            <div class="admin-kpi"><span data-i18n="dashboard.discount">Скидка</span><strong>15%</strong></div>
+          </div>
+          <div class="account-card reveal">
+            <h3 data-i18n="dashboard.quickTitle">Быстрые действия</h3>
+            <div class="quick-actions"><a class="gold-btn" href="index.html#contact" data-i18n="buttons.book">Записаться</a><a class="ghost-btn" href="pricing.html" data-i18n="nav.pricing">Прайс</a><a class="ghost-btn" href="shop.html" data-i18n="nav.shop">Магазин</a></div>
+          </div>
+          <div class="account-card reveal">
+            <h3 data-i18n="dashboard.history">История активности</h3>
+            <div class="admin-list" data-account-history></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="toast" data-toast></div>
+  <script src="account.js"></script>
+</body>
+</html>

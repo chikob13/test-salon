@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aurum Beauty Studio — премиальный сайт салона</title>
+  <meta name="description" content="Премиальный сайт салона красоты: онлайн-запись, маркетплейс, корзина, регистрация клиентов, мультиязычность и отдельная админ-панель." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800;900&family=Noto+Serif:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb--one"></div>
+  <div class="bg-orb bg-orb--two"></div>
+  <div class="bg-noise"></div>
+
+  <header class="header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="Aurum Beauty Studio">
+        <span class="brand__logo">A</span>
+        <span class="brand__copy"><strong>AURUM</strong><small>BEAUTY STUDIO</small></span>
+      </a>
+
+      <nav class="nav" data-nav>
+        <a href="#concept" data-i18n="nav.concept">Ваш сайт</a>
+        <a href="#services" data-i18n="nav.services">Услуги</a>
+        <a href="masters.html" data-i18n="nav.masters">Наши мастера</a>
+        <a href="pricing.html" data-i18n="nav.pricing">Прайс</a>
+        <a href="shop.html" data-i18n="nav.shop">Магазин</a>
+        <a href="menu.html" data-i18n="nav.menu">Меню</a>
+        <a href="#contact" data-i18n="nav.contact">Контакты</a>
+        <div class="lang lang--mobile">
+          <button type="button" class="lang__btn" data-lang="ru">РУС</button>
+          <button type="button" class="lang__btn" data-lang="kz">ҚАЗ</button>
+          <button type="button" class="lang__btn" data-lang="en">ENG</button>
+        </div>
+        <a class="nav__action" href="account.html" data-i18n="buttons.account">Кабинет</a>
+        <button class="nav__action nav__action--gold" type="button" data-open-booking data-i18n="buttons.book">Записаться</button>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang lang--desktop">
+          <button type="button" class="lang__btn" data-lang="ru">РУС</button>
+          <button type="button" class="lang__btn" data-lang="kz">ҚАЗ</button>
+          <button type="button" class="lang__btn" data-lang="en">ENG</button>
+        </div>
+        <a class="ghost-btn desktop-only" href="account.html" data-i18n="buttons.account">Кабинет</a>
+        <button class="gold-btn desktop-only" type="button" data-open-booking data-i18n="buttons.book">Записаться</button>
+        <button class="menu-btn" type="button" aria-label="Open menu" data-nav-toggle><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero section">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">AURUM BEAUTY STUDIO</p>
+          <h1 data-i18n-html="hero.title">Сайт салона, после которого хочется нажать <span>«Записаться»</span></h1>
+          <p class="hero__text" data-i18n="hero.text">Премиальная витрина, онлайн-запись, кабинет клиента, страница мастеров, магазин с корзиной и отдельная админ-панель — всё в одном аккуратном интерфейсе.</p>
+          <div class="hero__cta">
+            <button class="gold-btn" type="button" data-open-booking data-i18n="buttons.book">Записаться</button>
+            <a class="ghost-btn" href="#concept" data-i18n="buttons.seeConcept">Как может выглядеть сайт</a>
+          </div>
+          <div class="hero__facts">
+            <div class="fact-card"><strong>Mobile</strong><span data-i18n="hero.fact1">удобно с телефона</span></div>
+            <div class="fact-card"><strong>Shop</strong><span data-i18n="hero.fact2">товары и корзина</span></div>
+            <div class="fact-card"><strong>Admin</strong><span data-i18n="hero.fact3">отдельная панель</span></div>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="hero__image-frame magnetic-card"><img src="assets/hero-portrait.jpg" alt="Премиальный салон красоты" data-i18n-alt="alts.hero" /></div>
+          <div class="hero__floating-card glass-card"><span data-i18n="hero.floatingLabel">Хук для клиента</span><strong data-i18n="hero.floatingTitle">Запись за 30 секунд</strong><small data-i18n="hero.floatingText">Клиент не ищет WhatsApp внизу сайта — кнопка всегда рядом.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="concept section" id="concept">
+      <div class="container concept__grid">
+        <div class="concept__copy reveal">
+          <p class="eyebrow" data-i18n="concept.eyebrow">КАК МОЖЕТ ВЫГЛЯДЕТЬ ВАШ САЙТ</p>
+          <h2 data-i18n="concept.title">Не лендинг «для галочки», а сайт, который выглядит как готовый бренд.</h2>
+          <p data-i18n="concept.text">Такой формат подходит салонам, косметологиям, студиям маникюра, SPA, барбершопам и клиникам эстетики. Клиент видит уровень сервиса, выбирает мастера, смотрит прайс, добавляет товары в корзину и быстро оставляет заявку.</p>
+          <div class="concept__pills">
+            <span data-i18n="concept.pill1">мультиязычность</span>
+            <span data-i18n="concept.pill2">мобильная версия</span>
+            <span data-i18n="concept.pill3">магазин и корзина</span>
+            <span data-i18n="concept.pill4">страница мастеров</span>
+            <span data-i18n="concept.pill5">админка отдельно</span>
+          </div>
+        </div>
+        <div class="concept__preview reveal">
+          <div class="browser-mock">
+            <div class="browser-mock__bar"><span></span><span></span><span></span></div>
+            <div class="browser-mock__hero">
+              <div><small>AURUM</small><strong data-i18n="concept.mockTitle">Премиальный beauty-сайт</strong><p data-i18n="concept.mockText">Услуги, мастера, запись, магазин, акции и клиентская база.</p></div>
+              <img src="assets/service-makeup.jpg" alt="Beauty preview">
+            </div>
+            <div class="browser-mock__cards"><span data-i18n="concept.mockCard1">Онлайн-запись</span><span data-i18n="concept.mockCard2">Прайс</span><span data-i18n="concept.mockCard3">Корзина</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow" data-i18n="services.eyebrow">УСЛУГИ</p><h2 data-i18n="services.title">Понятные услуги, красивые карточки, сильные плюсы</h2><p data-i18n="services.text">Каждый блок объясняет клиенту не только «что это», но и почему стоит записаться.</p></div>
+        <div class="service-list" data-service-list></div>
+      </div>
+    </section>
+
+    <section class="specialists section" id="specialists">
+      <div class="container">
+        <div class="section-head reveal"><p class="eyebrow" data-i18n="specialists.eyebrow">МАСТЕРА</p><h2 data-i18n="specialists.title">Лица команды повышают доверие</h2><p data-i18n="specialists.text">На главной показываем короткое превью, а полная команда открывается отдельной красивой страницей.</p><a class="ghost-btn inline-btn" href="masters.html" data-i18n="specialists.button">Открыть страницу мастеров</a></div>
+        <div class="specialist-grid" data-specialist-grid></div>
+      </div>
+    </section>
+
+    <section class="site-modules section" id="site-modules">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="modules.eyebrow">ОТДЕЛЬНЫЕ ВКЛАДКИ</p>
+          <h2 data-i18n="modules.title">Прайс и маркетплейс вынесены в отдельные страницы</h2>
+          <p data-i18n="modules.text">Так сайт выглядит чище: главная продаёт атмосферу, прайс помогает выбрать услугу, магазин продаёт уходовую косметику и домашний уход.</p>
+        </div>
+        <div class="module-grid">
+          <a class="module-card reveal" href="pricing.html">
+            <span class="module-card__tag" data-i18n="modules.priceTag">BEAUTY MENU</span>
+            <h3 data-i18n="modules.priceTitle">Красивый прайс-лист</h3>
+            <p data-i18n="modules.priceText">Услуги сгруппированы по категориям, цены читаются легко, а карточки выглядят как премиальное меню.</p>
+            <strong data-i18n="modules.open">Открыть →</strong>
+          </a>
+          <a class="module-card module-card--dark reveal" href="shop.html">
+            <span class="module-card__tag" data-i18n="modules.shopTag">BEAUTY MARKET</span>
+            <h3 data-i18n="modules.shopTitle">Маркетплейс с корзиной</h3>
+            <p data-i18n="modules.shopText">Уходовую косметику, сыворотки, кремы и наборы можно добавить в корзину и отправить заказ.</p>
+            <strong data-i18n="modules.open">Открыть →</strong>
+          </a>
+          <a class="module-card reveal" href="menu.html">
+            <span class="module-card__tag" data-i18n="modules.menuTag">AURUM LOUNGE</span>
+            <h3 data-i18n="modules.menuTitle">Меню напитков и перекусов</h3>
+            <p data-i18n="modules.menuText">Кофе, лимонады, чай и лёгкие перекусы тоже можно красиво показать с отдельной корзиной прямо на сайте салона.</p>
+            <strong data-i18n="modules.open">Открыть →</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits section">
+      <div class="container benefits__grid">
+        <div class="benefits__media reveal"><img src="assets/promo-portrait.jpg" alt="Премиальный макияж" data-i18n-alt="alts.promo" /></div>
+        <div class="benefits__copy reveal">
+          <p class="eyebrow" data-i18n="benefits.eyebrow">ПОЧЕМУ ЗАХОЧЕТСЯ ТАКОЙ САЙТ</p>
+          <h2 data-i18n="benefits.title">Он продаёт атмосферу ещё до первого визита.</h2>
+          <ul class="benefit-list"><li data-i18n="benefits.item1">Сразу показывает уровень салона и визуальный вкус</li><li data-i18n="benefits.item2">Помогает выбрать услугу без лишних переписок</li><li data-i18n="benefits.item3">Собирает заявки, клиентов, подписчиков и заказы</li><li data-i18n="benefits.item4">Работает как посадочная страница для Instagram, TikTok, 2GIS и рекламы</li></ul>
+          <div class="promo-box"><strong data-i18n="benefits.promoTitle">Акция для новых клиентов</strong><p data-i18n="benefits.promoText">Скидка 15% на первое посещение или подарок при записи — хороший триггер для первой заявки.</p><a class="dark-btn" href="account.html" data-i18n="benefits.promoButton">Получить предложение</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter section" id="contact">
+      <div class="container newsletter__grid">
+        <div class="newsletter__copy reveal"><p class="eyebrow" data-i18n="newsletter.eyebrow">КЛИЕНТСКАЯ БАЗА</p><h2 data-i18n="newsletter.title">Подписки, акции и повторные продажи</h2><p data-i18n="newsletter.text">Форма подписки помогает собирать базу клиентов для скидок, напоминаний и сезонных предложений.</p><form class="newsletter-form" data-newsletter-form><input type="email" name="email" data-i18n-placeholder="newsletter.placeholder" placeholder="Ваш email" required /><button type="submit" class="gold-btn gold-btn--small" data-i18n="newsletter.button">Подписаться</button></form><small data-i18n="newsletter.note">В демо-версии подписчики сохраняются в отдельной админ-панели.</small></div>
+        <div class="contact-card reveal"><h3 data-i18n="contact.title">Контакты</h3><ul><li><strong data-i18n="contact.addressLabel">Адрес:</strong> <span data-i18n="contact.address">Алматы, пр. Абая 98, 2 этаж</span></li><li><strong data-i18n="contact.phoneLabel">Телефон:</strong> +7 (707) 555 44 33</li><li><strong data-i18n="contact.hoursLabel">График:</strong> <span data-i18n="contact.hours">ежедневно, 10:00–20:00</span></li><li><strong>Email:</strong> hello@aurumbeauty.demo</li></ul><div class="contact-actions"><button class="gold-btn" type="button" data-open-booking data-i18n="buttons.bookNow">Записаться сейчас</button><a class="whatsapp-btn" href="https://wa.me/77075554433?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%B2%20Aurum%20Beauty%20Studio" target="_blank" rel="noreferrer">WhatsApp</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div><a class="brand brand--footer" href="#home"><span class="brand__logo">A</span><span class="brand__copy"><strong>AURUM</strong><small>BEAUTY STUDIO</small></span></a><p data-i18n="footer.text">Готовый концепт сайта для beauty-бизнеса: витрина, запись, мастера, магазин, клиентская база и отдельная админ-панель.</p></div>
+      <div class="footer__right"><a class="ghost-btn" href="masters.html" data-i18n="nav.masters">Наши мастера</a><a class="ghost-btn" href="account.html" data-i18n="buttons.account">Кабинет</a></div>
+    </div>
+  </footer>
+
+  <a class="floating-cart-btn" href="shop.html" aria-label="Open marketplace"><span>🛍</span><strong data-floating-count>0</strong></a>
+  <button class="mobile-cta" type="button" data-open-booking><span>🗓</span><span data-i18n="buttons.book">Записаться</span></button>
+
+  <div class="modal" data-booking-modal><div class="modal__backdrop" data-close-modal></div><div class="modal__card modal__card--wide"><button class="modal__close" type="button" aria-label="Close" data-close-modal>×</button><div class="modal__head"><p class="eyebrow" data-i18n="booking.eyebrow">ОНЛАЙН-ЗАПИСЬ</p><h3 data-i18n="booking.title">Оставьте заявку</h3><p data-i18n="booking.text">Заявка сохранится в отдельной демо-админке и будет видна в разделе заявок.</p></div><form class="form-grid" data-booking-form><label><span data-i18n="forms.name">Имя</span><input type="text" name="name" data-i18n-placeholder="forms.namePlaceholder" placeholder="Ваше имя" required /></label><label><span data-i18n="forms.phone">Телефон</span><input type="tel" name="phone" placeholder="+7 700 000 00 00" required /></label><label><span data-i18n="forms.service">Услуга</span><select name="service" data-service-select required></select></label><label><span data-i18n="forms.date">Дата</span><input type="date" name="date" required /></label><label class="form-grid__full"><span data-i18n="forms.comment">Комментарий</span><textarea name="comment" rows="4" data-i18n-placeholder="forms.commentPlaceholder" placeholder="Удобное время, мастер, пожелания"></textarea></label><label class="checkbox form-grid__full"><input type="checkbox" required /><span data-i18n="booking.agree">Согласен(на) на обработку персональных данных и получение уведомлений.</span></label><button class="gold-btn form-grid__full" type="submit" data-i18n="booking.submit">Отправить заявку</button></form></div></div>
+
+  <div class="modal" data-auth-modal><div class="modal__backdrop" data-close-modal></div><div class="modal__card auth-card"><button class="modal__close" type="button" aria-label="Close" data-close-modal>×</button><div class="auth-tabs"><button class="auth-tab is-active" type="button" data-auth-tab="register" data-i18n="auth.registerTab">Регистрация</button><button class="auth-tab" type="button" data-auth-tab="login" data-i18n="auth.loginTab">Вход</button></div><div class="auth-view is-active" data-auth-view="register"><div class="modal__head"><p class="eyebrow" data-i18n="auth.eyebrow">ЛИЧНЫЙ КАБИНЕТ</p><h3 data-i18n="auth.title">Создайте клиентский профиль</h3><p data-i18n="auth.text">Профиль нужен для истории заявок, персональных скидок и быстрых повторных записей.</p></div><form class="stack-form" data-register-form><label><span data-i18n="forms.name">Имя</span><input type="text" name="name" data-i18n-placeholder="forms.namePlaceholder" placeholder="Ваше имя" required /></label><label><span data-i18n="forms.email">Email</span><input type="email" name="email" placeholder="you@example.com" required /></label><label><span data-i18n="forms.phone">Телефон</span><input type="tel" name="phone" placeholder="+7 700 000 00 00" required /></label><label class="checkbox"><input type="checkbox" name="subscribed" checked /><span data-i18n="auth.checkbox">Получать акции, напоминания и персональные предложения.</span></label><button class="gold-btn" type="submit" data-i18n="auth.submit">Создать профиль</button></form></div><div class="auth-view" data-auth-view="login"><div class="modal__head"><p class="eyebrow" data-i18n="auth.loginEyebrow">ВХОД</p><h3 data-i18n="auth.loginTitle">Войти в демо-кабинет</h3><p data-i18n="auth.loginText">Введите email, который использовали при регистрации в этой демо-версии.</p></div><form class="stack-form" data-login-form><label><span data-i18n="forms.email">Email</span><input type="email" name="email" placeholder="you@example.com" required /></label><button class="gold-btn" type="submit" data-i18n="auth.loginButton">Войти</button></form></div><div class="client-result" data-client-result></div></div></div>
+
+  <div class="modal" data-checkout-modal><div class="modal__backdrop" data-close-modal></div><div class="modal__card"><button class="modal__close" type="button" aria-label="Close" data-close-modal>×</button><div class="modal__head"><p class="eyebrow" data-i18n="checkout.eyebrow">ОФОРМЛЕНИЕ</p><h3 data-i18n="checkout.title">Оформить заказ</h3><p data-i18n="checkout.text">Заказ сохранится в отдельной демо-админке.</p></div><form class="stack-form" data-checkout-form><label><span data-i18n="forms.name">Имя</span><input type="text" name="name" data-i18n-placeholder="forms.namePlaceholder" placeholder="Ваше имя" required /></label><label><span data-i18n="forms.phone">Телефон</span><input type="tel" name="phone" placeholder="+7 700 000 00 00" required /></label><label><span data-i18n="forms.comment">Комментарий</span><textarea name="comment" rows="4" data-i18n-placeholder="checkout.commentPlaceholder" placeholder="Адрес, время, пожелания"></textarea></label><button class="gold-btn" type="submit" data-i18n="checkout.submit">Отправить заказ</button></form></div></div>
+
+  <div class="toast" data-toast></div>
+  <script src="script.js"></script>
+</body>
+</html>
